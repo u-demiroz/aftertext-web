@@ -1,51 +1,62 @@
 'use client'
 
+// aftertext.net/privacy — source of truth is u-demiroz/aftertext-web (src/app/privacy/page.tsx).
+// Updated 16 Dec 2026 to match what app 1.4.7 / iOS 1.8.2 actually does (docs/PRIVACY_DATA_MAP.md).
+
 import Link from 'next/link'
 import Image from 'next/image'
 import { useState } from 'react'
+
+const LINK = 'style="color:#FF2D78" class="underline"'
 
 const content = {
   en: {
     label: '🇬🇧 English',
     title: 'Privacy Policy',
-    updated: 'Last updated: May 2025',
+    updated: 'Last updated: 16 December 2026',
     sections: [
       {
         title: '1. Overview',
-        body: 'AfterText ("we", "our", or "us") is an entertainment-only AI chat analyzer. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.',
+        body: `AfterText ("we", "our", or "us") is an entertainment-only AI chat analyzer made by Tulpara. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, who processes it and your rights.`,
       },
       {
         title: '2. Data We Collect',
         items: [
-          '<strong>Chat Text:</strong> The text you paste into the app is sent to our AI provider for analysis and is not stored on our servers.',
-          '<strong>Analysis History:</strong> Stored locally on your device only. We do not upload your history.',
-          '<strong>Usage Data:</strong> Anonymized analytics (e.g., number of analyses, app version) to improve the service.',
-          '<strong>Ad Data:</strong> Our ad provider (Google AdMob) may collect device identifiers for personalized advertising.',
+          `<strong>Chat text:</strong> The text you paste, or that is read from your screenshots, is sent through our server (Google Firebase) to Google Gemini to produce your analysis. We do not store or log chat text on our servers.`,
+          `<strong>Screenshots:</strong> Screenshots are read on your device with Google ML Kit text recognition. Only if on-device recognition cannot read a screenshot, the image itself is sent to Google Gemini to extract the chat text. Images are not stored or logged.`,
+          `<strong>Analysis history:</strong> Stored locally on your device only. You can delete single entries or clear all history in Settings.`,
+          `<strong>Account (optional):</strong> You can use AfterText without an account. If you choose Sign in with Google or Apple in Settings, we receive the email address and name of that account (Google Firebase Authentication).`,
+          `<strong>Usage data:</strong> Daily counts linked to a random installation ID, not to your name or email: platform, device model, language and region, app version and how often screens and buttons are used. You can turn this off with "Share usage data" in Settings. We also use AppMetrica (Yandex) and Meta App Events for app analytics and crash reports.`,
+          `<strong>Ad data:</strong> Our ad provider, Google AdMob, may collect device identifiers, IP address and device information to show and measure ads. In the EU, UK and Switzerland we ask for your consent first (Google consent form); you can change your choice in Settings › Ad privacy choices.`,
+          `<strong>Purchases:</strong> Payments are handled by the App Store or Google Play. RevenueCat processes your purchase history under an anonymous ID so Pro can be unlocked and restored. We never see your payment details.`,
+          `<strong>Feedback and reports:</strong> If you send feedback or a safety report, your message and the email address you enter (optional) are delivered to our team.`,
         ],
       },
       {
         title: '3. How We Use Your Data',
         items: [
           'To provide and improve the AI analysis feature.',
-          'To display relevant advertisements via Google AdMob.',
-          'To understand usage patterns and fix bugs.',
+          'To display and measure advertisements via Google AdMob.',
+          'To unlock and restore Pro purchases.',
+          'To understand usage patterns, fix bugs and crashes.',
+          'To answer your feedback and handle safety reports.',
         ],
       },
       {
         title: '4. Data Sharing',
-        body: 'We do not sell your personal data. Chat text is processed by our AI provider and is not stored, shared with third parties, or used for training without explicit consent.',
+        body: `We do not sell your personal data. We share data only with the service providers that run the app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), Meta (App Events), RevenueCat and Slack (feedback messages only). We do not use your chats or screenshots to train AI models.`,
       },
       {
         title: "5. Children's Privacy",
-        body: 'AfterText is intended for users aged 18 and older. We do not knowingly collect data from children under 18. If you believe a child has provided us with data, please contact us immediately.',
+        body: 'AfterText is intended for users aged 17 and older. We do not knowingly collect data from children under 17. If you believe a child has provided us with data, please contact us immediately.',
       },
       {
         title: '6. Data Security',
-        body: 'We use industry-standard encryption for data in transit. Chat text is processed in real-time and not persisted beyond the analysis request.',
+        body: 'Data in transit is encrypted (HTTPS). Chat text and screenshots are processed in real time and are not kept beyond the analysis request.',
       },
       {
         title: '7. Your Rights',
-        body: "You may request deletion of any data associated with your usage by contacting us. Since history is stored locally, you can delete it directly from the app's Settings screen.",
+        body: `You can delete your account and the cloud data linked to it at any time in Settings › Delete Account, or as described on our <a href="/delete-account/" ${LINK}>account deletion page</a>. Deleting your account does not cancel a subscription; manage it in your App Store or Google Play account. History is stored on your device and can be deleted in Settings. For any other request about your data, contact us.`,
       },
       {
         title: '8. Entertainment Disclaimer',
@@ -68,44 +79,50 @@ const content = {
   tr: {
     label: '🇹🇷 Türkçe',
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: Mayıs 2025',
+    updated: 'Son güncelleme: 16 Aralık 2026',
     sections: [
       {
         title: '1. Genel Bakış',
-        body: 'AfterText ("biz", "bizim") yalnızca eğlence amaçlı bir yapay zeka sohbet analiz uygulamasıdır. Gizliliğinizi korumayı taahhüt ediyoruz. Bu politika, hangi verileri topladığımızı, nasıl kullandığımızı ve haklarınızı açıklamaktadır.',
+        body: `AfterText ("biz", "bizim"), Tulpara tarafından geliştirilen, yalnızca eğlence amaçlı bir yapay zeka sohbet analiz uygulamasıdır. Gizliliğinizi korumayı taahhüt ediyoruz. Bu politika, hangi verileri topladığımızı, nasıl kullandığımızı, kimlerin işlediğini ve haklarınızı açıklamaktadır.`,
       },
       {
         title: '2. Topladığımız Veriler',
         items: [
-          '<strong>Sohbet Metni:</strong> Uygulamaya yapıştırdığınız metin, analiz için yapay zeka sağlayıcımıza gönderilir ve sunucularımızda saklanmaz.',
-          '<strong>Analiz Geçmişi:</strong> Yalnızca cihazınızda yerel olarak saklanır. Geçmişinizi yüklemeyiz.',
-          '<strong>Kullanım Verileri:</strong> Hizmeti iyileştirmek amacıyla anonimleştirilmiş istatistikler (analiz sayısı, uygulama sürümü vb.) toplanır.',
-          '<strong>Reklam Verileri:</strong> Reklam sağlayıcımız (Google AdMob) kişiselleştirilmiş reklamlar için cihaz tanımlayıcıları toplayabilir.',
+          `<strong>Sohbet metni:</strong> Yapıştırdığınız ya da ekran görüntülerinizden okunan metin, analiz için sunucumuz (Google Firebase) üzerinden Google Gemini'ye gönderilir. Sohbet metnini sunucularımızda saklamaz ve kaydetmeyiz.`,
+          `<strong>Ekran görüntüleri:</strong> Ekran görüntüleri cihazınızda Google ML Kit metin tanıma ile okunur. Cihazdaki tanıma bir ekran görüntüsünü okuyamazsa, yalnızca o durumda görselin kendisi sohbet metnini çıkarmak için Google Gemini'ye gönderilir. Görseller saklanmaz ve kaydedilmez.`,
+          `<strong>Analiz geçmişi:</strong> Yalnızca cihazınızda saklanır. Ayarlar'dan tek tek ya da tamamen silebilirsiniz.`,
+          `<strong>Hesap (isteğe bağlı):</strong> AfterText'i hesap olmadan kullanabilirsiniz. Ayarlar'da Google veya Apple ile giriş yaparsanız o hesabın e-posta adresi ve adı bize iletilir (Google Firebase Authentication).`,
+          `<strong>Kullanım verileri:</strong> Adınıza veya e-postanıza değil, rastgele bir kurulum kimliğine bağlı günlük sayılar: platform, cihaz modeli, dil ve bölge, uygulama sürümü, ekran ve düğmelerin ne sıklıkta kullanıldığı. Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Uygulama istatistikleri ve çökme raporları için AppMetrica (Yandex) ve Meta App Events da kullanılır.`,
+          `<strong>Reklam verileri:</strong> Reklam sağlayıcımız Google AdMob, reklam göstermek ve ölçmek için cihaz tanımlayıcıları, IP adresi ve cihaz bilgisi toplayabilir. AB, İngiltere ve İsviçre'de önce onayınızı isteriz (Google onay formu); tercihinizi Ayarlar › Ad privacy choices bölümünden değiştirebilirsiniz.`,
+          `<strong>Satın almalar:</strong> Ödemeleri App Store veya Google Play alır. RevenueCat, Pro'nun açılıp geri yüklenebilmesi için satın alma geçmişinizi anonim bir kimlikle işler. Ödeme bilgilerinizi hiçbir zaman görmeyiz.`,
+          `<strong>Geri bildirim ve bildirimler:</strong> Geri bildirim veya güvenlik bildirimi gönderirseniz mesajınız ve girdiğiniz e-posta adresi (isteğe bağlı) ekibimize iletilir.`,
         ],
       },
       {
         title: '3. Verilerinizi Nasıl Kullanıyoruz',
         items: [
           'Yapay zeka analiz özelliğini sağlamak ve geliştirmek için.',
-          'Google AdMob aracılığıyla ilgili reklamları göstermek için.',
-          'Kullanım kalıplarını anlamak ve hataları düzeltmek için.',
+          'Google AdMob aracılığıyla reklam göstermek ve ölçmek için.',
+          'Pro satın almalarını açmak ve geri yüklemek için.',
+          'Kullanım kalıplarını anlamak, hataları ve çökmeleri düzeltmek için.',
+          'Geri bildirimlerinizi yanıtlamak ve güvenlik bildirimlerini incelemek için.',
         ],
       },
       {
         title: '4. Veri Paylaşımı',
-        body: 'Kişisel verilerinizi satmıyoruz. Sohbet metni, yapay zeka sağlayıcımız tarafından işlenir; üçüncü taraflarla paylaşılmaz, saklanmaz ve açık rıza olmadan eğitim amacıyla kullanılmaz.',
+        body: `Kişisel verilerinizi satmıyoruz. Verileri yalnızca uygulamayı çalıştıran hizmet sağlayıcılarla paylaşırız: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), Meta (App Events), RevenueCat ve Slack (yalnızca geri bildirim mesajları). Sohbetlerinizi veya ekran görüntülerinizi yapay zeka modeli eğitmek için kullanmayız.`,
       },
       {
         title: '5. Çocukların Gizliliği',
-        body: 'AfterText, 18 yaş ve üzeri kullanıcılara yöneliktir. 18 yaşın altındaki çocuklardan bilerek veri toplamıyoruz. Bir çocuğun bize veri sağladığını düşünüyorsanız lütfen bize hemen ulaşın.',
+        body: 'AfterText, 17 yaş ve üzeri kullanıcılara yöneliktir. 17 yaşın altındaki çocuklardan bilerek veri toplamıyoruz. Bir çocuğun bize veri sağladığını düşünüyorsanız lütfen bize hemen ulaşın.',
       },
       {
         title: '6. Veri Güvenliği',
-        body: 'İletim sırasındaki veriler için endüstri standardı şifreleme kullanıyoruz. Sohbet metni gerçek zamanlı olarak işlenir ve analiz isteğinin ötesinde saklanmaz.',
+        body: 'İletim sırasındaki veriler şifrelenir (HTTPS). Sohbet metni ve ekran görüntüleri gerçek zamanlı işlenir ve analiz isteğinin ötesinde saklanmaz.',
       },
       {
         title: '7. Haklarınız',
-        body: "Kullanımınızla ilişkili verilerin silinmesini bize ulaşarak talep edebilirsiniz. Geçmiş yerel olarak saklandığından, uygulamanın Ayarlar ekranından doğrudan silebilirsiniz.",
+        body: `Hesabınızı ve ona bağlı bulut verilerini istediğiniz zaman Ayarlar › Delete Account bölümünden ya da <a href="/delete-account/" ${LINK}>hesap silme sayfamızda</a> anlatıldığı şekilde silebilirsiniz. Hesabı silmek aboneliği iptal etmez; aboneliğinizi App Store veya Google Play hesabınızdan yönetin. Geçmiş cihazınızda saklanır ve Ayarlar'dan silinebilir. Verilerinizle ilgili diğer talepleriniz için bize ulaşın.`,
       },
       {
         title: '8. Eğlence Feragatnamesi',
@@ -128,44 +145,50 @@ const content = {
   ru: {
     label: '🇷🇺 Русский',
     title: 'Политика конфиденциальности',
-    updated: 'Последнее обновление: май 2025',
+    updated: 'Последнее обновление: 16 декабря 2026',
     sections: [
       {
         title: '1. Обзор',
-        body: 'AfterText («мы», «нас») — развлекательное приложение для анализа переписок на основе искусственного интеллекта. Мы обязуемся защищать вашу конфиденциальность. Настоящая политика объясняет, какие данные мы собираем, как их используем и каковы ваши права.',
+        body: `AfterText («мы», «нас») — развлекательное приложение для анализа переписок на основе искусственного интеллекта от Tulpara. Мы обязуемся защищать вашу конфиденциальность. Настоящая политика объясняет, какие данные мы собираем, как их используем, кто их обрабатывает и каковы ваши права.`,
       },
       {
         title: '2. Данные, которые мы собираем',
         items: [
-          '<strong>Текст переписки:</strong> Текст, вставленный в приложение, отправляется нашему поставщику ИИ для анализа и не хранится на наших серверах.',
-          '<strong>История анализов:</strong> Хранится только локально на вашем устройстве. Мы не загружаем вашу историю.',
-          '<strong>Данные об использовании:</strong> Анонимизированная статистика (количество анализов, версия приложения) для улучшения сервиса.',
-          '<strong>Рекламные данные:</strong> Наш рекламный провайдер (Google AdMob) может собирать идентификаторы устройств для персонализированной рекламы.',
+          `<strong>Текст переписки:</strong> Текст, который вы вставляете или который распознан на ваших скриншотах, отправляется через наш сервер (Google Firebase) в Google Gemini для анализа. Мы не храним и не записываем текст переписки на наших серверах.`,
+          `<strong>Скриншоты:</strong> Скриншоты распознаются на вашем устройстве с помощью Google ML Kit. Только если распознавание на устройстве не смогло прочитать скриншот, само изображение отправляется в Google Gemini, чтобы извлечь текст переписки. Изображения не хранятся и не записываются.`,
+          `<strong>История анализов:</strong> Хранится только на вашем устройстве. Вы можете удалить отдельные записи или всю историю в Настройках.`,
+          `<strong>Аккаунт (по желанию):</strong> AfterText можно использовать без аккаунта. Если вы входите через Google или Apple в Настройках, мы получаем адрес электронной почты и имя этого аккаунта (Google Firebase Authentication).`,
+          `<strong>Данные об использовании:</strong> Ежедневные счётчики, привязанные к случайному идентификатору установки, а не к вашему имени или почте: платформа, модель устройства, язык и регион, версия приложения и частота использования экранов и кнопок. Это можно отключить переключателем «Share usage data» в Настройках. Для статистики и отчётов о сбоях также используются AppMetrica (Яндекс) и Meta App Events.`,
+          `<strong>Рекламные данные:</strong> Наш рекламный провайдер Google AdMob может собирать идентификаторы устройства, IP-адрес и сведения об устройстве для показа и измерения рекламы. В ЕС, Великобритании и Швейцарии мы сначала запрашиваем ваше согласие (форма согласия Google); изменить выбор можно в Настройках › Ad privacy choices.`,
+          `<strong>Покупки:</strong> Платежи обрабатывают App Store или Google Play. RevenueCat обрабатывает историю покупок под анонимным идентификатором, чтобы открыть и восстановить Pro. Мы никогда не видим ваши платёжные данные.`,
+          `<strong>Отзывы и жалобы:</strong> Если вы отправляете отзыв или жалобу, ваше сообщение и указанный адрес почты (по желанию) передаются нашей команде.`,
         ],
       },
       {
         title: '3. Как мы используем ваши данные',
         items: [
           'Для предоставления и улучшения функции ИИ-анализа.',
-          'Для отображения релевантной рекламы через Google AdMob.',
-          'Для понимания паттернов использования и исправления ошибок.',
+          'Для показа и измерения рекламы через Google AdMob.',
+          'Для открытия и восстановления покупок Pro.',
+          'Для понимания паттернов использования, исправления ошибок и сбоев.',
+          'Для ответов на отзывы и рассмотрения жалоб.',
         ],
       },
       {
         title: '4. Передача данных',
-        body: 'Мы не продаём ваши личные данные. Текст переписки обрабатывается нашим поставщиком ИИ и не хранится, не передаётся третьим сторонам и не используется для обучения без явного согласия.',
+        body: `Мы не продаём ваши личные данные. Мы передаём данные только поставщикам услуг, которые обеспечивают работу приложения: Google (Firebase, Gemini, ML Kit, AdMob), Яндекс (AppMetrica), Meta (App Events), RevenueCat и Slack (только сообщения обратной связи). Мы не используем ваши переписки или скриншоты для обучения моделей ИИ.`,
       },
       {
         title: '5. Конфиденциальность детей',
-        body: 'AfterText предназначен для пользователей от 18 лет. Мы сознательно не собираем данные детей до 18 лет. Если вы считаете, что ребёнок предоставил нам свои данные, немедленно свяжитесь с нами.',
+        body: 'AfterText предназначен для пользователей от 17 лет. Мы сознательно не собираем данные детей до 17 лет. Если вы считаете, что ребёнок предоставил нам свои данные, немедленно свяжитесь с нами.',
       },
       {
         title: '6. Безопасность данных',
-        body: 'Мы используем отраслевое шифрование для данных при передаче. Текст переписки обрабатывается в реальном времени и не хранится дольше, чем требуется для запроса анализа.',
+        body: 'Данные при передаче шифруются (HTTPS). Текст переписки и скриншоты обрабатываются в реальном времени и не хранятся дольше, чем требуется для запроса анализа.',
       },
       {
         title: '7. Ваши права',
-        body: 'Вы можете запросить удаление любых данных, связанных с вашим использованием, связавшись с нами. Поскольку история хранится локально, вы можете удалить её прямо в разделе «Настройки» приложения.',
+        body: `Вы можете в любой момент удалить аккаунт и связанные с ним облачные данные в Настройках › Delete Account или способом, описанным на <a href="/delete-account/" ${LINK}>странице удаления аккаунта</a>. Удаление аккаунта не отменяет подписку; управляйте ею в аккаунте App Store или Google Play. История хранится на устройстве и удаляется в Настройках. По другим вопросам о ваших данных свяжитесь с нами.`,
       },
       {
         title: '8. Развлекательный дисклеймер',
@@ -188,44 +211,50 @@ const content = {
   es: {
     label: '🇪🇸 Español',
     title: 'Política de Privacidad',
-    updated: 'Última actualización: Mayo 2025',
+    updated: 'Última actualización: 16 de diciembre de 2026',
     sections: [
       {
         title: '1. Resumen',
-        body: 'AfterText ("nosotros") es una aplicación de análisis de chats por IA, solo para entretenimiento. Estamos comprometidos con la protección de tu privacidad. Esta política explica qué datos recopilamos, cómo los usamos y tus derechos.',
+        body: `AfterText ("nosotros") es una aplicación de análisis de chats por IA, solo para entretenimiento, creada por Tulpara. Estamos comprometidos con la protección de tu privacidad. Esta política explica qué datos recopilamos, cómo los usamos, quién los procesa y tus derechos.`,
       },
       {
         title: '2. Datos que Recopilamos',
         items: [
-          '<strong>Texto del Chat:</strong> El texto que pegas en la app se envía a nuestro proveedor de IA para análisis y no se almacena en nuestros servidores.',
-          '<strong>Historial de Análisis:</strong> Almacenado localmente en tu dispositivo. No subimos tu historial.',
-          '<strong>Datos de Uso:</strong> Estadísticas anonimizadas (número de análisis, versión de la app) para mejorar el servicio.',
-          '<strong>Datos Publicitarios:</strong> Nuestro proveedor de anuncios (Google AdMob) puede recopilar identificadores de dispositivo para publicidad personalizada.',
+          `<strong>Texto del chat:</strong> El texto que pegas, o que se lee de tus capturas, se envía a través de nuestro servidor (Google Firebase) a Google Gemini para generar tu análisis. No almacenamos ni registramos el texto del chat en nuestros servidores.`,
+          `<strong>Capturas de pantalla:</strong> Las capturas se leen en tu dispositivo con el reconocimiento de texto de Google ML Kit. Solo si el reconocimiento en el dispositivo no puede leer una captura, la imagen se envía a Google Gemini para extraer el texto del chat. Las imágenes no se almacenan ni se registran.`,
+          `<strong>Historial de análisis:</strong> Se guarda solo en tu dispositivo. Puedes borrar entradas sueltas o todo el historial en Ajustes.`,
+          `<strong>Cuenta (opcional):</strong> Puedes usar AfterText sin cuenta. Si eliges iniciar sesión con Google o Apple en Ajustes, recibimos el correo electrónico y el nombre de esa cuenta (Google Firebase Authentication).`,
+          `<strong>Datos de uso:</strong> Recuentos diarios vinculados a un ID de instalación aleatorio, no a tu nombre ni correo: plataforma, modelo de dispositivo, idioma y región, versión de la app y con qué frecuencia se usan pantallas y botones. Puedes desactivarlo con "Share usage data" en Ajustes. También usamos AppMetrica (Yandex) y Meta App Events para estadísticas e informes de fallos.`,
+          `<strong>Datos publicitarios:</strong> Nuestro proveedor de anuncios, Google AdMob, puede recopilar identificadores del dispositivo, dirección IP e información del dispositivo para mostrar y medir anuncios. En la UE, el Reino Unido y Suiza pedimos primero tu consentimiento (formulario de consentimiento de Google); puedes cambiar tu elección en Ajustes › Ad privacy choices.`,
+          `<strong>Compras:</strong> Los pagos los gestionan App Store o Google Play. RevenueCat procesa tu historial de compras con un ID anónimo para activar y restaurar Pro. Nunca vemos tus datos de pago.`,
+          `<strong>Comentarios y reportes:</strong> Si envías un comentario o un reporte de seguridad, tu mensaje y el correo que indiques (opcional) llegan a nuestro equipo.`,
         ],
       },
       {
         title: '3. Cómo Usamos tus Datos',
         items: [
           'Para proporcionar y mejorar la función de análisis por IA.',
-          'Para mostrar anuncios relevantes a través de Google AdMob.',
-          'Para entender los patrones de uso y corregir errores.',
+          'Para mostrar y medir anuncios a través de Google AdMob.',
+          'Para activar y restaurar compras de Pro.',
+          'Para entender los patrones de uso y corregir errores y fallos.',
+          'Para responder a tus comentarios y gestionar reportes de seguridad.',
         ],
       },
       {
         title: '4. Compartición de Datos',
-        body: 'No vendemos tus datos personales. El texto del chat es procesado por nuestro proveedor de IA y no se almacena, comparte con terceros ni se usa para entrenamiento sin consentimiento explícito.',
+        body: `No vendemos tus datos personales. Solo compartimos datos con los proveedores que hacen funcionar la app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), Meta (App Events), RevenueCat y Slack (solo mensajes de comentarios). No usamos tus chats ni tus capturas para entrenar modelos de IA.`,
       },
       {
         title: '5. Privacidad de Menores',
-        body: 'AfterText está destinado a usuarios mayores de 18 años. No recopilamos datos de menores de 18 años a sabiendas. Si crees que un menor nos ha proporcionado datos, contáctanos de inmediato.',
+        body: 'AfterText está destinado a usuarios de 17 años o más. No recopilamos datos de menores de 17 años a sabiendas. Si crees que un menor nos ha proporcionado datos, contáctanos de inmediato.',
       },
       {
         title: '6. Seguridad de Datos',
-        body: 'Usamos cifrado estándar del sector para los datos en tránsito. El texto del chat se procesa en tiempo real y no se conserva más allá de la solicitud de análisis.',
+        body: 'Los datos en tránsito están cifrados (HTTPS). El texto del chat y las capturas se procesan en tiempo real y no se conservan más allá de la solicitud de análisis.',
       },
       {
         title: '7. Tus Derechos',
-        body: 'Puedes solicitar la eliminación de cualquier dato asociado a tu uso contactándonos. Como el historial se almacena localmente, puedes eliminarlo directamente desde la pantalla de Configuración de la app.',
+        body: `Puedes eliminar tu cuenta y los datos en la nube vinculados a ella en cualquier momento en Ajustes › Delete Account, o como se explica en nuestra <a href="/delete-account/" ${LINK}>página de eliminación de cuenta</a>. Eliminar la cuenta no cancela una suscripción; gestiónala en tu cuenta de App Store o Google Play. El historial se guarda en tu dispositivo y se puede borrar en Ajustes. Para cualquier otra solicitud sobre tus datos, contáctanos.`,
       },
       {
         title: '8. Aviso de Entretenimiento',

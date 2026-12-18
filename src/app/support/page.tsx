@@ -28,16 +28,16 @@ const content = {
         a: 'Open the app → go to Settings → tap "Clear History". All locally stored analyses will be permanently deleted.',
       },
       {
-        q: 'AfterText says my results expired. Why?',
-        a: 'Free analysis results are available for 24 hours. Upgrade to AfterText Pro to unlock unlimited, permanent history.',
+        q: 'How many free analyses do I get?',
+        a: 'Two free analyses every day. When they run out you can watch a short ad for one more, or get AfterText Pro for unlimited analyses without ads. The counter resets at midnight.',
       },
       {
         q: 'How do I cancel my subscription?',
-        a: 'Subscriptions are managed through Apple. Go to Settings → Apple ID → Subscriptions → AfterText → Cancel Subscription.',
+        a: 'Subscriptions are managed by the store you bought from. iPhone: Settings → your name → Subscriptions → AfterText → Cancel Subscription. Android: Google Play → profile icon → Payments & subscriptions → Subscriptions → AfterText → Cancel. Deleting the app or your account does not cancel a subscription.',
       },
       {
         q: 'The app crashed or isn\'t working. What do I do?',
-        a: 'Try force-closing and reopening the app. If the issue persists, make sure you\'re on the latest version and contact us at hello@tulpara.com with your device model and iOS version.',
+        a: 'Try force-closing and reopening the app. If the issue persists, make sure you\'re on the latest version and contact us at hello@tulpara.com with your device model and Android or iOS version.',
       },
       {
         q: 'Is AfterText suitable for all ages?',
@@ -72,16 +72,16 @@ const content = {
         a: 'Uygulamayı açın → Ayarlar\'a gidin → "Geçmişi Temizle"ye dokunun. Yerel olarak saklanan tüm analizler kalıcı olarak silinir.',
       },
       {
-        q: 'Sonuçlarımın süresi doldu yazıyor. Neden?',
-        a: 'Ücretsiz analiz sonuçları 24 saat süreyle erişilebilir. Sınırsız ve kalıcı geçmiş için AfterText Pro\'ya yükseltin.',
+        q: 'Kaç ücretsiz analiz hakkım var?',
+        a: 'Her gün 2 ücretsiz analiz. Bitince kısa bir reklam izleyerek bir analiz daha açabilir ya da reklamsız ve sınırsız analiz için AfterText Pro\'ya geçebilirsiniz. Sayaç gece yarısı sıfırlanır.',
       },
       {
         q: 'Aboneliğimi nasıl iptal ederim?',
-        a: 'Abonelikler Apple üzerinden yönetilir. Ayarlar → Apple ID → Abonelikler → AfterText → Aboneliği İptal Et yolunu izleyin.',
+        a: 'Abonelikler satın aldığınız mağaza üzerinden yönetilir. iPhone: Ayarlar → adınız → Abonelikler → AfterText → Aboneliği İptal Et. Android: Google Play → profil simgesi → Ödemeler ve abonelikler → Abonelikler → AfterText → İptal et. Uygulamayı veya hesabınızı silmek aboneliği iptal etmez.',
       },
       {
         q: 'Uygulama çöktü veya çalışmıyor. Ne yapmalıyım?',
-        a: 'Uygulamayı tamamen kapatıp yeniden açmayı deneyin. Sorun devam ederse güncel sürümde olduğunuzdan emin olun ve cihaz modeliniz ile iOS sürümünüzü belirterek hello@tulpara.com adresine yazın.',
+        a: 'Uygulamayı tamamen kapatıp yeniden açmayı deneyin. Sorun devam ederse güncel sürümde olduğunuzdan emin olun ve cihaz modeliniz ile Android veya iOS sürümünüzü belirterek hello@tulpara.com adresine yazın.',
       },
       {
         q: 'AfterText her yaşa uygun mu?',
@@ -116,16 +116,16 @@ const content = {
         a: 'Abre la app → ve a Configuración → toca "Borrar historial". Todos los análisis almacenados localmente se eliminarán de forma permanente.',
       },
       {
-        q: 'AfterText dice que mis resultados han expirado. ¿Por qué?',
-        a: 'Los resultados de análisis gratuitos están disponibles por 24 horas. Actualiza a AfterText Pro para desbloquear historial ilimitado y permanente.',
+        q: '¿Cuántos análisis gratis tengo?',
+        a: 'Dos análisis gratis cada día. Cuando se acaben, puedes ver un anuncio corto para obtener uno más o pasarte a AfterText Pro para análisis ilimitados y sin anuncios. El contador se reinicia a medianoche.',
       },
       {
         q: '¿Cómo cancelo mi suscripción?',
-        a: 'Las suscripciones se gestionan a través de Apple. Ve a Configuración → Apple ID → Suscripciones → AfterText → Cancelar suscripción.',
+        a: 'Las suscripciones se gestionan en la tienda donde compraste. iPhone: Configuración → tu nombre → Suscripciones → AfterText → Cancelar suscripción. Android: Google Play → icono de perfil → Pagos y suscripciones → Suscripciones → AfterText → Cancelar. Eliminar la app o tu cuenta no cancela la suscripción.',
       },
       {
         q: 'La app se cerró o no funciona. ¿Qué hago?',
-        a: 'Intenta cerrar y volver a abrir la app. Si el problema persiste, asegúrate de tener la última versión y contáctanos en hello@tulpara.com con tu modelo de dispositivo y versión de iOS.',
+        a: 'Intenta cerrar y volver a abrir la app. Si el problema persiste, asegúrate de tener la última versión y contáctanos en hello@tulpara.com con tu modelo de dispositivo y versión de Android o iOS.',
       },
       {
         q: '¿AfterText es apto para todas las edades?',
@@ -160,16 +160,16 @@ const content = {
         a: 'Откройте приложение → перейдите в Настройки → нажмите «Очистить историю». Все локально сохранённые анализы будут удалены навсегда.',
       },
       {
-        q: 'AfterText пишет, что срок результатов истёк. Почему?',
-        a: 'Результаты бесплатного анализа доступны в течение 24 часов. Перейдите на AfterText Pro для безлимитной и постоянной истории.',
+        q: 'Сколько бесплатных анализов я получаю?',
+        a: 'Два бесплатных анализа каждый день. Когда они закончатся, можно посмотреть короткую рекламу и получить ещё один или перейти на AfterText Pro: безлимитные анализы без рекламы. Счётчик обнуляется в полночь.',
       },
       {
         q: 'Как отменить подписку?',
-        a: 'Подписками управляет Apple. Перейдите в Настройки → Apple ID → Подписки → AfterText → Отменить подписку.',
+        a: 'Подпиской управляет магазин, в котором вы её оформили. iPhone: Настройки → ваше имя → Подписки → AfterText → Отменить подписку. Android: Google Play → значок профиля → Платежи и подписки → Подписки → AfterText → Отменить. Удаление приложения или аккаунта не отменяет подписку.',
       },
       {
         q: 'Приложение вылетает или не работает. Что делать?',
-        a: 'Попробуйте полностью закрыть и снова открыть приложение. Если проблема не устранена, убедитесь, что у вас последняя версия, и напишите нам на hello@tulpara.com, указав модель устройства и версию iOS.',
+        a: 'Попробуйте полностью закрыть и снова открыть приложение. Если проблема не устранена, убедитесь, что у вас последняя версия, и напишите нам на hello@tulpara.com, указав модель устройства и версию Android или iOS.',
       },
       {
         q: 'AfterText подходит для всех возрастов?',

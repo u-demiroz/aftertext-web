@@ -543,7 +543,7 @@ export default function Home() {
           </svg>
           <span>Download AfterText Free</span>
         </a>
-        <p className="text-white/20 text-sm mt-4">iOS · Free to download · 3 free analyses/day</p>
+        <p className="text-white/20 text-sm mt-4">Android &amp; iOS · Free to download · 2 free analyses a day</p>
       </section>
 
       {/* ═══════════════════ FOOTER ═══════════════════ */}
@@ -556,7 +556,7 @@ export default function Home() {
             </span>
           </div>
           <p className="text-white/20 text-xs">
-            © {new Date().getFullYear()} AfterText · For entertainment only · Not therapy
+            © {new Date().getFullYear()} Tulpara Studio · AfterText · For entertainment only · Not therapy
           </p>
           <div className="flex gap-5 text-sm">
             <Link href="/support" className="text-white/30 hover:text-white/70 transition-colors">
@@ -567,6 +567,9 @@ export default function Home() {
             </Link>
             <Link href="/child-safety" className="text-white/30 hover:text-white/70 transition-colors">
               Child Safety
+            </Link>
+            <Link href="/terms" className="text-white/30 hover:text-white/70 transition-colors">
+              Terms
             </Link>
             <a
               href="https://www.tulpara.com"

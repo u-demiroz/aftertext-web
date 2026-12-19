@@ -79,7 +79,7 @@ const content = {
   tr: {
     label: '🇹🇷 Türkçe',
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: 16 Aralık 2026',
+    updated: 'Son güncelleme: 19 Aralık 2026',
     sections: [
       {
         title: '1. Genel Bakış',
@@ -137,7 +137,19 @@ const content = {
         body: 'AfterText, Çocuk Cinsel İstismarı ve Sömürüsü (CSAE) konusunda sıfır tolerans politikasına sahiptir. Çocukları tehlikeye atan her türlü içerik veya davranışı kesinlikle yasaklarız; buna çocuk cinsel istismar materyali (CSAM) yükleme/paylaşma, küçükleri kandırma veya uygulamayı çocuklara zarar vermek amacıyla kullanma dahildir. Kullanıcıların 17 yaşında veya daha büyük olması gerekmektedir. İhlaller hesabın derhal kapatılmasıyla sonuçlanır ve kolluk kuvvetlerine bildirilebilir. Endişelerinizi bildirmek için: <a href="mailto:hello@tulpara.com" style="color:#FF2D78">hello@tulpara.com</a>',
       },
       {
-        title: '11. İletişim',
+        title: '11. KVKK Aydınlatma Metni',
+        items: [
+          `<strong>Veri sorumlusu:</strong> 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu Uğur Demiröz'dür (Tulpara Studio). İletişim: <a href="mailto:hello@tulpara.com" ${LINK}>hello@tulpara.com</a>.`,
+          `<strong>İşlenen veriler ve amaçlar:</strong> Hangi verilerin hangi amaçla işlendiği yukarıdaki 2. ve 3. bölümlerde yazılıdır. Sohbet metni ve ekran görüntüleri yalnızca istediğiniz analizi üretmek için işlenir ve sunucularımızda saklanmaz.`,
+          `<strong>Hukuki sebepler:</strong> Analiz hizmetinin sunulması ve satın almaların açılması, sizinle kurulan sözleşmenin ifası için gereklidir (KVKK m.5/2-c). Hata ve çökme takibi, güvenlik, kötüye kullanımın önlenmesi ve kullanım istatistikleri meşru menfaatimize dayanır (m.5/2-f); kullanım verilerini Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Reklam gösterimi ve ölçümü meşru menfaatimize dayanır; AB, İngiltere ve İsviçre'de Google onay formunda, iPhone'da uygulamalar arası izleme isteminde verdiğiniz izin ayrıca aranır ve bu izni Ayarlar'dan geri alabilirsiniz.`,
+          `<strong>Toplama yöntemi:</strong> Veriler uygulama üzerinden, elektronik ortamda ve otomatik yollarla toplanır.`,
+          `<strong>Aktarım ve yurt dışı:</strong> Veriler, 4. bölümde sayılan hizmet sağlayıcılara (Google, Yandex, RevenueCat, Slack) yalnızca yukarıdaki amaçlarla aktarılır. Bu sağlayıcıların sunucuları Türkiye dışında bulunduğundan aktarım yurt dışına yapılır ve KVKK m.9 kapsamında gerçekleştirilir.`,
+          `<strong>Haklarınız (KVKK m.11):</strong> Kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, KVKK m.7 şartlarıyla silinmesini veya yok edilmesini ve bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.`,
+          `<strong>Başvuru:</strong> Taleplerinizi <a href="mailto:hello@tulpara.com" ${LINK}>hello@tulpara.com</a> adresine iletebilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır (KVKK m.13). Hesabınızı ve bulut verilerinizi uygulamada Ayarlar › Delete Account ile kendiniz de silebilirsiniz.`,
+        ],
+      },
+      {
+        title: '12. İletişim',
         body: 'Sorularınız için: <a href="mailto:hello@tulpara.com" class="underline" style="color:#FF2D78">hello@tulpara.com</a>',
       },
     ],

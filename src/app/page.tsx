@@ -581,6 +581,35 @@ export default function Home() {
             </a>
           </div>
         </div>
+        <section
+          id="contact"
+          aria-labelledby="contact-heading"
+          className="max-w-5xl mx-auto mt-8 pt-6 border-t border-white/5 text-center sm:text-left"
+        >
+          <h2 id="contact-heading" className="text-white/40 text-xs font-semibold uppercase tracking-wider mb-2">
+            Contact · İletişim
+          </h2>
+          <p className="text-white/30 text-xs leading-relaxed">
+            Operator / İşleten: Uğur Demiröz (Tulpara Studio) ·{' '}
+            <a href="mailto:hello@tulpara.com" className="hover:text-white/70 transition-colors">
+              hello@tulpara.com
+            </a>{' '}
+            ·{' '}
+            <a href="tel:+19094532300" className="hover:text-white/70 transition-colors">
+              +1 909 453 2300
+            </a>
+            <br />
+            Hosting / Barındırma: GitHub, Inc. (GitHub Pages) ·{' '}
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white/70 transition-colors"
+            >
+              github.com
+            </a>
+          </p>
+        </section>
       </footer>
 
       {/* Float keyframe inline */}

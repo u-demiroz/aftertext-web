@@ -15,4 +15,4 @@ jobs:
       - run: npm ci
       - run: npx --no-install next build
       - name: Every footer page was exported
-        run: for p in support privacy child-safety terms delete-account; do test -f "out/$p/index.html" || { echo "missing $p"; exit 1; }; done
+        run: for p in support privacy child-safety terms delete-account; do test -f "out/$p/index.html" || { echo "missing $p"; exit 1; }; done; for f in sitemap.xml robots.txt og-image.png; do test -f "out/$f" || { echo "missing $f"; exit 1; }; done

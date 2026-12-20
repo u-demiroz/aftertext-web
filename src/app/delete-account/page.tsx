@@ -8,6 +8,7 @@ import Image from 'next/image'
 export const metadata: Metadata = {
   title: 'Delete your account – After Text',
   description: 'How to delete your After Text account and what is deleted.',
+  alternates: { canonical: '/delete-account/' },
 }
 
 const pink = { color: '#FF2D78' }

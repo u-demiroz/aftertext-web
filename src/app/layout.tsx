@@ -4,7 +4,7 @@ import './globals.css'
 const SITE = 'https://aftertext.net'
 const TITLE = 'AfterText: Roast My Chat — AI Text & Chat Analyzer'
 const DESCRIPTION =
-  'Upload a chat screenshot or paste your texts and get a brutally honest AI roast: a score, ghost risk, interest level and reply ideas. Free on iPhone and Android, 2 analyses a day. For entertainment only.'
+  'Upload a chat screenshot or paste your texts and get a brutally honest AI roast: a score, ghost risk, interest level and reply ideas. Free on iPhone and Android with 2 free analyses a day. For entertainment only.'
 
 export const metadata: Metadata = {
   title: TITLE,

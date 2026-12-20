@@ -35,6 +35,8 @@ export const metadata: Metadata = {
     description: 'Your brutally honest AI best friend. Upload a chat, get the savage truth. Free on iPhone and Android.',
     images: ['/og-image.png'],
   },
+  // Google Search Console ownership check (public token, safe to commit).
+  verification: { google: 'yyMvxCK8sOk8jEMxmu17-mG_2Gwa6xfWzLoxdMS0vbA' },
   other: {
     // Smart App Banner on iPhone Safari (App Store id from the store page).
     'apple-itunes-app': 'app-id=6767917062',

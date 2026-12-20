@@ -3,6 +3,7 @@ import Link from 'next/link'
 export const metadata = {
   title: 'Terms of Use · AfterText',
   description: 'The rules for using AfterText, the entertainment-only AI chat roast app by Tulpara Studio.',
+  alternates: { canonical: '/terms/' },
 }
 
 const H2 = { fontSize: '17px', fontWeight: 700, color: '#FF2D78', marginBottom: '10px' } as const

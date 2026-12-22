@@ -2,6 +2,7 @@
 
 // aftertext.net/privacy — source of truth is u-demiroz/aftertext-web (src/app/privacy/page.tsx).
 // Updated 16 Dec 2026 to match what app 1.4.7 / iOS 1.8.2 actually does (docs/PRIVACY_DATA_MAP.md).
+// 22 Dec 2026: Meta App Events removed from current versions (Android 1.4.9, iOS 1.8.4; SDK dropped 19 Dec).
 
 import Link from 'next/link'
 import Image from 'next/image'
@@ -13,7 +14,7 @@ const content = {
   en: {
     label: '🇬🇧 English',
     title: 'Privacy Policy',
-    updated: 'Last updated: 16 December 2026',
+    updated: 'Last updated: 22 December 2026',
     sections: [
       {
         title: '1. Overview',
@@ -26,7 +27,7 @@ const content = {
           `<strong>Screenshots:</strong> Screenshots are read on your device with Google ML Kit text recognition. Only if on-device recognition cannot read a screenshot, the image itself is sent to Google Gemini to extract the chat text. Images are not stored or logged.`,
           `<strong>Analysis history:</strong> Stored locally on your device only. You can delete single entries or clear all history in Settings.`,
           `<strong>Account (optional):</strong> You can use AfterText without an account. If you choose Sign in with Google or Apple in Settings, we receive the email address and name of that account (Google Firebase Authentication).`,
-          `<strong>Usage data:</strong> Daily counts linked to a random installation ID, not to your name or email: platform, device model, language and region, app version and how often screens and buttons are used. You can turn this off with "Share usage data" in Settings. We also use AppMetrica (Yandex) and Meta App Events for app analytics and crash reports.`,
+          `<strong>Usage data:</strong> Daily counts linked to a random installation ID, not to your name or email: platform, device model, language and region, app version and how often screens and buttons are used. You can turn this off with "Share usage data" in Settings. We also use AppMetrica (Yandex) for app analytics and crash reports. Older app versions (Android before 1.4.9, iOS before 1.8.4) also used Meta App Events; current versions do not include it.`,
           `<strong>Ad data:</strong> Our ad provider, Google AdMob, may collect device identifiers, IP address and device information to show and measure ads. In the EU, UK and Switzerland we ask for your consent first (Google consent form); you can change your choice in Settings › Ad privacy choices.`,
           `<strong>Purchases:</strong> Payments are handled by the App Store or Google Play. RevenueCat processes your purchase history under an anonymous ID so Pro can be unlocked and restored. We never see your payment details.`,
           `<strong>Feedback and reports:</strong> If you send feedback or a safety report, your message and the email address you enter (optional) are delivered to our team.`,
@@ -44,7 +45,7 @@ const content = {
       },
       {
         title: '4. Data Sharing',
-        body: `We do not sell your personal data. We share data only with the service providers that run the app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), Meta (App Events), RevenueCat and Slack (feedback messages only). We do not use your chats or screenshots to train AI models.`,
+        body: `We do not sell your personal data. We share data only with the service providers that run the app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), RevenueCat and Slack (feedback messages only); older app versions also Meta (App Events). We do not use your chats or screenshots to train AI models.`,
       },
       {
         title: "5. Children's Privacy",
@@ -79,7 +80,7 @@ const content = {
   tr: {
     label: '🇹🇷 Türkçe',
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: 19 Aralık 2026',
+    updated: 'Son güncelleme: 22 Aralık 2026',
     sections: [
       {
         title: '1. Genel Bakış',
@@ -92,7 +93,7 @@ const content = {
           `<strong>Ekran görüntüleri:</strong> Ekran görüntüleri cihazınızda Google ML Kit metin tanıma ile okunur. Cihazdaki tanıma bir ekran görüntüsünü okuyamazsa, yalnızca o durumda görselin kendisi sohbet metnini çıkarmak için Google Gemini'ye gönderilir. Görseller saklanmaz ve kaydedilmez.`,
           `<strong>Analiz geçmişi:</strong> Yalnızca cihazınızda saklanır. Ayarlar'dan tek tek ya da tamamen silebilirsiniz.`,
           `<strong>Hesap (isteğe bağlı):</strong> AfterText'i hesap olmadan kullanabilirsiniz. Ayarlar'da Google veya Apple ile giriş yaparsanız o hesabın e-posta adresi ve adı bize iletilir (Google Firebase Authentication).`,
-          `<strong>Kullanım verileri:</strong> Adınıza veya e-postanıza değil, rastgele bir kurulum kimliğine bağlı günlük sayılar: platform, cihaz modeli, dil ve bölge, uygulama sürümü, ekran ve düğmelerin ne sıklıkta kullanıldığı. Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Uygulama istatistikleri ve çökme raporları için AppMetrica (Yandex) ve Meta App Events da kullanılır.`,
+          `<strong>Kullanım verileri:</strong> Adınıza veya e-postanıza değil, rastgele bir kurulum kimliğine bağlı günlük sayılar: platform, cihaz modeli, dil ve bölge, uygulama sürümü, ekran ve düğmelerin ne sıklıkta kullanıldığı. Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Uygulama istatistikleri ve çökme raporları için AppMetrica (Yandex) da kullanılır. Eski uygulama sürümleri (Android 1.4.9 ve iOS 1.8.4 öncesi) Meta App Events de kullanıyordu; güncel sürümlerde yoktur.`,
           `<strong>Reklam verileri:</strong> Reklam sağlayıcımız Google AdMob, reklam göstermek ve ölçmek için cihaz tanımlayıcıları, IP adresi ve cihaz bilgisi toplayabilir. AB, İngiltere ve İsviçre'de önce onayınızı isteriz (Google onay formu); tercihinizi Ayarlar › Ad privacy choices bölümünden değiştirebilirsiniz.`,
           `<strong>Satın almalar:</strong> Ödemeleri App Store veya Google Play alır. RevenueCat, Pro'nun açılıp geri yüklenebilmesi için satın alma geçmişinizi anonim bir kimlikle işler. Ödeme bilgilerinizi hiçbir zaman görmeyiz.`,
           `<strong>Geri bildirim ve bildirimler:</strong> Geri bildirim veya güvenlik bildirimi gönderirseniz mesajınız ve girdiğiniz e-posta adresi (isteğe bağlı) ekibimize iletilir.`,
@@ -110,7 +111,7 @@ const content = {
       },
       {
         title: '4. Veri Paylaşımı',
-        body: `Kişisel verilerinizi satmıyoruz. Verileri yalnızca uygulamayı çalıştıran hizmet sağlayıcılarla paylaşırız: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), Meta (App Events), RevenueCat ve Slack (yalnızca geri bildirim mesajları). Sohbetlerinizi veya ekran görüntülerinizi yapay zeka modeli eğitmek için kullanmayız.`,
+        body: `Kişisel verilerinizi satmıyoruz. Verileri yalnızca uygulamayı çalıştıran hizmet sağlayıcılarla paylaşırız: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), RevenueCat ve Slack (yalnızca geri bildirim mesajları); eski uygulama sürümlerinde ayrıca Meta (App Events). Sohbetlerinizi veya ekran görüntülerinizi yapay zeka modeli eğitmek için kullanmayız.`,
       },
       {
         title: '5. Çocukların Gizliliği',
@@ -143,7 +144,7 @@ const content = {
           `<strong>İşlenen veriler ve amaçlar:</strong> Hangi verilerin hangi amaçla işlendiği yukarıdaki 2. ve 3. bölümlerde yazılıdır. Sohbet metni ve ekran görüntüleri yalnızca istediğiniz analizi üretmek için işlenir ve sunucularımızda saklanmaz.`,
           `<strong>Hukuki sebepler:</strong> Analiz hizmetinin sunulması ve satın almaların açılması, sizinle kurulan sözleşmenin ifası için gereklidir (KVKK m.5/2-c). Hata ve çökme takibi, güvenlik, kötüye kullanımın önlenmesi ve kullanım istatistikleri meşru menfaatimize dayanır (m.5/2-f); kullanım verilerini Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Reklam gösterimi ve ölçümü meşru menfaatimize dayanır; AB, İngiltere ve İsviçre'de Google onay formunda, iPhone'da uygulamalar arası izleme isteminde verdiğiniz izin ayrıca aranır ve bu izni Ayarlar'dan geri alabilirsiniz.`,
           `<strong>Toplama yöntemi:</strong> Veriler uygulama üzerinden, elektronik ortamda ve otomatik yollarla toplanır.`,
-          `<strong>Aktarım ve yurt dışı:</strong> Veriler, 4. bölümde sayılan hizmet sağlayıcılara (Google, Yandex, RevenueCat, Slack) yalnızca yukarıdaki amaçlarla aktarılır. Bu sağlayıcıların sunucuları Türkiye dışında bulunduğundan aktarım yurt dışına yapılır ve KVKK m.9 kapsamında gerçekleştirilir.`,
+          `<strong>Aktarım ve yurt dışı:</strong> Veriler, 4. bölümde sayılan hizmet sağlayıcılara (Google, Yandex, RevenueCat, Slack; eski sürümlerde Meta) yalnızca yukarıdaki amaçlarla aktarılır. Bu sağlayıcıların sunucuları Türkiye dışında bulunduğundan aktarım yurt dışına yapılır ve KVKK m.9 kapsamında gerçekleştirilir.`,
           `<strong>Haklarınız (KVKK m.11):</strong> Kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, KVKK m.7 şartlarıyla silinmesini veya yok edilmesini ve bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.`,
           `<strong>Başvuru:</strong> Taleplerinizi <a href="mailto:hello@tulpara.com" ${LINK}>hello@tulpara.com</a> adresine iletebilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır (KVKK m.13). Hesabınızı ve bulut verilerinizi uygulamada Ayarlar › Delete Account ile kendiniz de silebilirsiniz.`,
         ],
@@ -157,7 +158,7 @@ const content = {
   ru: {
     label: '🇷🇺 Русский',
     title: 'Политика конфиденциальности',
-    updated: 'Последнее обновление: 16 декабря 2026',
+    updated: 'Последнее обновление: 22 декабря 2026',
     sections: [
       {
         title: '1. Обзор',
@@ -170,7 +171,7 @@ const content = {
           `<strong>Скриншоты:</strong> Скриншоты распознаются на вашем устройстве с помощью Google ML Kit. Только если распознавание на устройстве не смогло прочитать скриншот, само изображение отправляется в Google Gemini, чтобы извлечь текст переписки. Изображения не хранятся и не записываются.`,
           `<strong>История анализов:</strong> Хранится только на вашем устройстве. Вы можете удалить отдельные записи или всю историю в Настройках.`,
           `<strong>Аккаунт (по желанию):</strong> AfterText можно использовать без аккаунта. Если вы входите через Google или Apple в Настройках, мы получаем адрес электронной почты и имя этого аккаунта (Google Firebase Authentication).`,
-          `<strong>Данные об использовании:</strong> Ежедневные счётчики, привязанные к случайному идентификатору установки, а не к вашему имени или почте: платформа, модель устройства, язык и регион, версия приложения и частота использования экранов и кнопок. Это можно отключить переключателем «Share usage data» в Настройках. Для статистики и отчётов о сбоях также используются AppMetrica (Яндекс) и Meta App Events.`,
+          `<strong>Данные об использовании:</strong> Ежедневные счётчики, привязанные к случайному идентификатору установки, а не к вашему имени или почте: платформа, модель устройства, язык и регион, версия приложения и частота использования экранов и кнопок. Это можно отключить переключателем «Share usage data» в Настройках. Для статистики и отчётов о сбоях также используется AppMetrica (Яндекс). Старые версии приложения (Android до 1.4.9, iOS до 1.8.4) также использовали Meta App Events; в текущих версиях его нет.`,
           `<strong>Рекламные данные:</strong> Наш рекламный провайдер Google AdMob может собирать идентификаторы устройства, IP-адрес и сведения об устройстве для показа и измерения рекламы. В ЕС, Великобритании и Швейцарии мы сначала запрашиваем ваше согласие (форма согласия Google); изменить выбор можно в Настройках › Ad privacy choices.`,
           `<strong>Покупки:</strong> Платежи обрабатывают App Store или Google Play. RevenueCat обрабатывает историю покупок под анонимным идентификатором, чтобы открыть и восстановить Pro. Мы никогда не видим ваши платёжные данные.`,
           `<strong>Отзывы и жалобы:</strong> Если вы отправляете отзыв или жалобу, ваше сообщение и указанный адрес почты (по желанию) передаются нашей команде.`,
@@ -188,7 +189,7 @@ const content = {
       },
       {
         title: '4. Передача данных',
-        body: `Мы не продаём ваши личные данные. Мы передаём данные только поставщикам услуг, которые обеспечивают работу приложения: Google (Firebase, Gemini, ML Kit, AdMob), Яндекс (AppMetrica), Meta (App Events), RevenueCat и Slack (только сообщения обратной связи). Мы не используем ваши переписки или скриншоты для обучения моделей ИИ.`,
+        body: `Мы не продаём ваши личные данные. Мы передаём данные только поставщикам услуг, которые обеспечивают работу приложения: Google (Firebase, Gemini, ML Kit, AdMob), Яндекс (AppMetrica), RevenueCat и Slack (только сообщения обратной связи); в старых версиях приложения также Meta (App Events). Мы не используем ваши переписки или скриншоты для обучения моделей ИИ.`,
       },
       {
         title: '5. Конфиденциальность детей',
@@ -223,7 +224,7 @@ const content = {
   es: {
     label: '🇪🇸 Español',
     title: 'Política de Privacidad',
-    updated: 'Última actualización: 16 de diciembre de 2026',
+    updated: 'Última actualización: 22 de diciembre de 2026',
     sections: [
       {
         title: '1. Resumen',
@@ -236,7 +237,7 @@ const content = {
           `<strong>Capturas de pantalla:</strong> Las capturas se leen en tu dispositivo con el reconocimiento de texto de Google ML Kit. Solo si el reconocimiento en el dispositivo no puede leer una captura, la imagen se envía a Google Gemini para extraer el texto del chat. Las imágenes no se almacenan ni se registran.`,
           `<strong>Historial de análisis:</strong> Se guarda solo en tu dispositivo. Puedes borrar entradas sueltas o todo el historial en Ajustes.`,
           `<strong>Cuenta (opcional):</strong> Puedes usar AfterText sin cuenta. Si eliges iniciar sesión con Google o Apple en Ajustes, recibimos el correo electrónico y el nombre de esa cuenta (Google Firebase Authentication).`,
-          `<strong>Datos de uso:</strong> Recuentos diarios vinculados a un ID de instalación aleatorio, no a tu nombre ni correo: plataforma, modelo de dispositivo, idioma y región, versión de la app y con qué frecuencia se usan pantallas y botones. Puedes desactivarlo con "Share usage data" en Ajustes. También usamos AppMetrica (Yandex) y Meta App Events para estadísticas e informes de fallos.`,
+          `<strong>Datos de uso:</strong> Recuentos diarios vinculados a un ID de instalación aleatorio, no a tu nombre ni correo: plataforma, modelo de dispositivo, idioma y región, versión de la app y con qué frecuencia se usan pantallas y botones. Puedes desactivarlo con "Share usage data" en Ajustes. También usamos AppMetrica (Yandex) para estadísticas e informes de fallos. Las versiones anteriores de la app (Android antes de 1.4.9, iOS antes de 1.8.4) también usaban Meta App Events; las versiones actuales no lo incluyen.`,
           `<strong>Datos publicitarios:</strong> Nuestro proveedor de anuncios, Google AdMob, puede recopilar identificadores del dispositivo, dirección IP e información del dispositivo para mostrar y medir anuncios. En la UE, el Reino Unido y Suiza pedimos primero tu consentimiento (formulario de consentimiento de Google); puedes cambiar tu elección en Ajustes › Ad privacy choices.`,
           `<strong>Compras:</strong> Los pagos los gestionan App Store o Google Play. RevenueCat procesa tu historial de compras con un ID anónimo para activar y restaurar Pro. Nunca vemos tus datos de pago.`,
           `<strong>Comentarios y reportes:</strong> Si envías un comentario o un reporte de seguridad, tu mensaje y el correo que indiques (opcional) llegan a nuestro equipo.`,
@@ -254,7 +255,7 @@ const content = {
       },
       {
         title: '4. Compartición de Datos',
-        body: `No vendemos tus datos personales. Solo compartimos datos con los proveedores que hacen funcionar la app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), Meta (App Events), RevenueCat y Slack (solo mensajes de comentarios). No usamos tus chats ni tus capturas para entrenar modelos de IA.`,
+        body: `No vendemos tus datos personales. Solo compartimos datos con los proveedores que hacen funcionar la app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), RevenueCat y Slack (solo mensajes de comentarios); en versiones anteriores de la app, también Meta (App Events). No usamos tus chats ni tus capturas para entrenar modelos de IA.`,
       },
       {
         title: '5. Privacidad de Menores',

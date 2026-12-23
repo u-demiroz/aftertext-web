@@ -16,3 +16,7 @@ jobs:
       - run: npx --no-install next build
       - name: Every footer page was exported
         run: for p in support privacy child-safety terms delete-account; do test -f "out/$p/index.html" || { echo "missing $p"; exit 1; }; done; for f in sitemap.xml robots.txt og-image.png; do test -f "out/$f" || { echo "missing $f"; exit 1; }; done
+      - name: Store links are tracked and no dead CTA
+        run: |
+          grep -q 'utm_source%3Daftertext.net' out/index.html || { echo "Play link lost its referrer"; exit 1; }
+          if grep -q 'href="#"' out/index.html; then echo 'dead href="#" link on home page'; exit 1; fi

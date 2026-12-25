@@ -17,11 +17,11 @@ const content = {
     faq: [
       {
         q: 'How does AfterText work?',
-        a: 'Paste any chat conversation into AfterText and our AI will analyze the tone, sentiment, and subtext — giving you an entertaining breakdown of what\'s really being said.',
+        a: 'Upload a screenshot of any chat, or paste the messages, and our AI will analyze the tone, sentiment, and subtext — giving you an entertaining breakdown of what\'s really being said.',
       },
       {
         q: 'Is my chat data stored or shared?',
-        a: 'No. The text you paste is sent to our AI provider for analysis only and is never stored on our servers. Your analysis history is saved locally on your device.',
+        a: 'No. The chat text (pasted, or read from your screenshot) is sent to our AI provider for analysis only and is never stored on our servers. Your analysis history is saved locally on your device.',
       },
       {
         q: 'How do I delete my history?',
@@ -61,11 +61,11 @@ const content = {
     faq: [
       {
         q: 'AfterText nasıl çalışır?',
-        a: 'Herhangi bir sohbet konuşmasını AfterText\'e yapıştırın; yapay zekamız tonunu, duygusunu ve alt metnini analiz ederek gerçekte ne söylendiğini eğlenceli bir şekilde ortaya koyar.',
+        a: 'Herhangi bir sohbetin ekran görüntüsünü yükleyin ya da mesajları yapıştırın; yapay zekamız tonunu, duygusunu ve alt metnini analiz ederek gerçekte ne söylendiğini eğlenceli bir şekilde ortaya koyar.',
       },
       {
         q: 'Sohbet verilerim saklanıyor veya paylaşılıyor mu?',
-        a: 'Hayır. Yapıştırdığınız metin yalnızca analiz için yapay zeka sağlayıcımıza gönderilir ve sunucularımızda hiçbir zaman saklanmaz. Analiz geçmişiniz yalnızca cihazınızda yerel olarak kaydedilir.',
+        a: 'Hayır. Sohbet metni (yapıştırdığınız ya da ekran görüntünüzden okunan) yalnızca analiz için yapay zeka sağlayıcımıza gönderilir ve sunucularımızda hiçbir zaman saklanmaz. Analiz geçmişiniz yalnızca cihazınızda yerel olarak kaydedilir.',
       },
       {
         q: 'Geçmişimi nasıl silerim?',
@@ -105,11 +105,11 @@ const content = {
     faq: [
       {
         q: '¿Cómo funciona AfterText?',
-        a: 'Pega cualquier conversación de chat en AfterText y nuestra IA analizará el tono, el sentimiento y el subtexto, dándote un desglose entretenido de lo que realmente se está diciendo.',
+        a: 'Sube una captura de cualquier chat o pega los mensajes, y nuestra IA analizará el tono, el sentimiento y el subtexto, dándote un desglose entretenido de lo que realmente se está diciendo.',
       },
       {
         q: '¿Mis datos de chat se almacenan o comparten?',
-        a: 'No. El texto que pegas se envía a nuestro proveedor de IA solo para análisis y nunca se almacena en nuestros servidores. Tu historial de análisis se guarda localmente en tu dispositivo.',
+        a: 'No. El texto del chat (pegado o leído de tu captura) se envía a nuestro proveedor de IA solo para análisis y nunca se almacena en nuestros servidores. Tu historial de análisis se guarda localmente en tu dispositivo.',
       },
       {
         q: '¿Cómo elimino mi historial?',
@@ -149,11 +149,11 @@ const content = {
     faq: [
       {
         q: 'Как работает AfterText?',
-        a: 'Вставьте любую переписку в AfterText, и наш ИИ проанализирует тон, настроение и подтекст — и выдаст вам развлекательный разбор того, что действительно имеется в виду.',
+        a: 'Загрузите скриншот любой переписки или вставьте сообщения, и наш ИИ проанализирует тон, настроение и подтекст — и выдаст вам развлекательный разбор того, что действительно имеется в виду.',
       },
       {
         q: 'Мои данные переписки хранятся или передаются?',
-        a: 'Нет. Вставленный текст отправляется нашему поставщику ИИ только для анализа и никогда не хранится на наших серверах. История анализов сохраняется только локально на вашем устройстве.',
+        a: 'Нет. Текст переписки (вставленный или распознанный со скриншота) отправляется нашему поставщику ИИ только для анализа и никогда не хранится на наших серверах. История анализов сохраняется только локально на вашем устройстве.',
       },
       {
         q: 'Как удалить историю?',

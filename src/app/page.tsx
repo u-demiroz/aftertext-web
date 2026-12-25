@@ -29,8 +29,8 @@ const vibeQuotes = [
 const steps = [
   {
     icon: '📋',
-    title: 'Paste the Chat',
-    desc: 'Copy any romantic or dating conversation and drop it in.',
+    title: 'Drop in the Chat',
+    desc: 'Upload a screenshot from any messaging app, or paste the messages.',
     color: '#9B30FF',
   },
   {
@@ -67,9 +67,9 @@ const features = [
     color: '#00E5FF',
   },
   {
-    icon: '☢️',
-    label: 'Toxicity Score',
-    desc: 'Red flags measured, ranked, and roasted.',
+    icon: '🌶️',
+    label: 'Soft, Honest or Savage',
+    desc: 'Pick how hard the roast hits. All three modes are free.',
     color: '#FF2D78',
   },
   {
@@ -81,7 +81,7 @@ const features = [
   {
     icon: '📝',
     label: 'Suggested Replies',
-    desc: 'Cool, Flirty, or Savage — you choose the energy.',
+    desc: 'Cool or Flirty ideas for your next text, plus a bolder Clever Reply with Pro.',
     color: '#00E5FF',
   },
 ]
@@ -162,8 +162,8 @@ function GhostRiskCard() {
           className="flex-1 rounded-2xl p-3 border border-white/10 text-center"
           style={{ background: 'rgba(0,229,255,0.07)' }}
         >
-          <p className="text-white/40 text-xs mb-1">Toxicity</p>
-          <p className="font-black text-xl" style={{ color: '#00E5FF' }}>61%</p>
+          <p className="text-white/40 text-xs mb-1">Your effort</p>
+          <p className="font-black text-xl" style={{ color: '#00E5FF' }}>72%</p>
         </div>
       </div>
 
@@ -293,7 +293,7 @@ export default function Home() {
         {/* Sub headline */}
         <p className="text-lg sm:text-xl text-white/50 max-w-xl mx-auto mb-10 leading-relaxed">
           Your brutally honest AI best friend with internet brain rot and elite gossip instincts.
-          Paste a chat. Get the savage truth.
+          Upload a chat. Get the savage truth.
         </p>
 
         {/* CTA Buttons */}
@@ -538,7 +538,7 @@ export default function Home() {
           </span>
         </h2>
         <p className="text-white/40 text-lg mb-10">
-          Paste the chat. Face the facts. Survive the drama.
+          Upload the chat. Face the facts. Survive the drama.
         </p>
         <a
           href={footerCtaHref}

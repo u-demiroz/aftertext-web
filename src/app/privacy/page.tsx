@@ -3,6 +3,7 @@
 // aftertext.net/privacy — source of truth is u-demiroz/aftertext-web (src/app/privacy/page.tsx).
 // Updated 16 Dec 2026 to match what app 1.4.7 / iOS 1.8.2 actually does (docs/PRIVACY_DATA_MAP.md).
 // 22 Dec 2026: Meta App Events removed from current versions (Android 1.4.9, iOS 1.8.4; SDK dropped 19 Dec).
+// 27 Dec 2026: push notifications disclosed (Firebase Cloud Messaging; asked after the first result from Android 1.4.10 / iOS 1.8.5).
 
 import Link from 'next/link'
 import Image from 'next/image'
@@ -14,7 +15,7 @@ const content = {
   en: {
     label: '🇬🇧 English',
     title: 'Privacy Policy',
-    updated: 'Last updated: 22 December 2026',
+    updated: 'Last updated: 27 December 2026',
     sections: [
       {
         title: '1. Overview',
@@ -31,6 +32,7 @@ const content = {
           `<strong>Ad data:</strong> Our ad provider, Google AdMob, may collect device identifiers, IP address and device information to show and measure ads. In the EU, UK and Switzerland we ask for your consent first (Google consent form); you can change your choice in Settings › Ad privacy choices.`,
           `<strong>Purchases:</strong> Payments are handled by the App Store or Google Play. RevenueCat processes your purchase history under an anonymous ID so Pro can be unlocked and restored. We never see your payment details.`,
           `<strong>Feedback and reports:</strong> If you send feedback or a safety report, your message and the email address you enter (optional) are delivered to our team.`,
+          `<strong>Notifications:</strong> If you allow notifications, Google Firebase Cloud Messaging gives the app a random installation token so we can send occasional reminders (for example, that your free analyses are ready again). The token is not linked to your name, email or chats. You can turn notifications off at any time in your phone's settings.`,
         ],
       },
       {
@@ -41,6 +43,7 @@ const content = {
           'To unlock and restore Pro purchases.',
           'To understand usage patterns, fix bugs and crashes.',
           'To answer your feedback and handle safety reports.',
+          'To send occasional reminders, only if you allow notifications.',
         ],
       },
       {
@@ -80,7 +83,7 @@ const content = {
   tr: {
     label: '🇹🇷 Türkçe',
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: 22 Aralık 2026',
+    updated: 'Son güncelleme: 27 Aralık 2026',
     sections: [
       {
         title: '1. Genel Bakış',
@@ -97,6 +100,7 @@ const content = {
           `<strong>Reklam verileri:</strong> Reklam sağlayıcımız Google AdMob, reklam göstermek ve ölçmek için cihaz tanımlayıcıları, IP adresi ve cihaz bilgisi toplayabilir. AB, İngiltere ve İsviçre'de önce onayınızı isteriz (Google onay formu); tercihinizi Ayarlar › Ad privacy choices bölümünden değiştirebilirsiniz.`,
           `<strong>Satın almalar:</strong> Ödemeleri App Store veya Google Play alır. RevenueCat, Pro'nun açılıp geri yüklenebilmesi için satın alma geçmişinizi anonim bir kimlikle işler. Ödeme bilgilerinizi hiçbir zaman görmeyiz.`,
           `<strong>Geri bildirim ve bildirimler:</strong> Geri bildirim veya güvenlik bildirimi gönderirseniz mesajınız ve girdiğiniz e-posta adresi (isteğe bağlı) ekibimize iletilir.`,
+          `<strong>Bildirimler:</strong> Bildirimlere izin verirseniz Google Firebase Cloud Messaging uygulamaya rastgele bir kurulum anahtarı verir; böylece ara sıra hatırlatma gönderebiliriz (ör. ücretsiz analizlerinizin yeniden hazır olduğu). Bu anahtar adınıza, e-postanıza veya sohbetlerinize bağlanmaz. Bildirimleri istediğiniz an telefonunuzun ayarlarından kapatabilirsiniz.`,
         ],
       },
       {
@@ -107,6 +111,7 @@ const content = {
           'Pro satın almalarını açmak ve geri yüklemek için.',
           'Kullanım kalıplarını anlamak, hataları ve çökmeleri düzeltmek için.',
           'Geri bildirimlerinizi yanıtlamak ve güvenlik bildirimlerini incelemek için.',
+          'Yalnızca bildirimlere izin verdiyseniz ara sıra hatırlatma göndermek için.',
         ],
       },
       {
@@ -142,7 +147,7 @@ const content = {
         items: [
           `<strong>Veri sorumlusu:</strong> 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu Uğur Demiröz'dür (Tulpara Studio). İletişim: <a href="mailto:hello@tulpara.com" ${LINK}>hello@tulpara.com</a>.`,
           `<strong>İşlenen veriler ve amaçlar:</strong> Hangi verilerin hangi amaçla işlendiği yukarıdaki 2. ve 3. bölümlerde yazılıdır. Sohbet metni ve ekran görüntüleri yalnızca istediğiniz analizi üretmek için işlenir ve sunucularımızda saklanmaz.`,
-          `<strong>Hukuki sebepler:</strong> Analiz hizmetinin sunulması ve satın almaların açılması, sizinle kurulan sözleşmenin ifası için gereklidir (KVKK m.5/2-c). Hata ve çökme takibi, güvenlik, kötüye kullanımın önlenmesi ve kullanım istatistikleri meşru menfaatimize dayanır (m.5/2-f); kullanım verilerini Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Reklam gösterimi ve ölçümü meşru menfaatimize dayanır; AB, İngiltere ve İsviçre'de Google onay formunda, iPhone'da uygulamalar arası izleme isteminde verdiğiniz izin ayrıca aranır ve bu izni Ayarlar'dan geri alabilirsiniz.`,
+          `<strong>Hukuki sebepler:</strong> Analiz hizmetinin sunulması ve satın almaların açılması, sizinle kurulan sözleşmenin ifası için gereklidir (KVKK m.5/2-c). Hata ve çökme takibi, güvenlik, kötüye kullanımın önlenmesi ve kullanım istatistikleri meşru menfaatimize dayanır (m.5/2-f); kullanım verilerini Ayarlar'daki "Share usage data" ile kapatabilirsiniz. Reklam gösterimi ve ölçümü meşru menfaatimize dayanır; AB, İngiltere ve İsviçre'de Google onay formunda, iPhone'da uygulamalar arası izleme isteminde verdiğiniz izin ayrıca aranır ve bu izni Ayarlar'dan geri alabilirsiniz. Hatırlatma bildirimleri yalnızca telefonunuzun bildirim izni penceresinde izin verdiyseniz gönderilir; izni telefon ayarlarından geri alabilirsiniz.`,
           `<strong>Toplama yöntemi:</strong> Veriler uygulama üzerinden, elektronik ortamda ve otomatik yollarla toplanır.`,
           `<strong>Aktarım ve yurt dışı:</strong> Veriler, 4. bölümde sayılan hizmet sağlayıcılara (Google, Yandex, RevenueCat, Slack; eski sürümlerde Meta) yalnızca yukarıdaki amaçlarla aktarılır. Bu sağlayıcıların sunucuları Türkiye dışında bulunduğundan aktarım yurt dışına yapılır ve KVKK m.9 kapsamında gerçekleştirilir.`,
           `<strong>Haklarınız (KVKK m.11):</strong> Kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, KVKK m.7 şartlarıyla silinmesini veya yok edilmesini ve bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.`,
@@ -158,7 +163,7 @@ const content = {
   ru: {
     label: '🇷🇺 Русский',
     title: 'Политика конфиденциальности',
-    updated: 'Последнее обновление: 22 декабря 2026',
+    updated: 'Последнее обновление: 27 декабря 2026',
     sections: [
       {
         title: '1. Обзор',
@@ -175,6 +180,7 @@ const content = {
           `<strong>Рекламные данные:</strong> Наш рекламный провайдер Google AdMob может собирать идентификаторы устройства, IP-адрес и сведения об устройстве для показа и измерения рекламы. В ЕС, Великобритании и Швейцарии мы сначала запрашиваем ваше согласие (форма согласия Google); изменить выбор можно в Настройках › Ad privacy choices.`,
           `<strong>Покупки:</strong> Платежи обрабатывают App Store или Google Play. RevenueCat обрабатывает историю покупок под анонимным идентификатором, чтобы открыть и восстановить Pro. Мы никогда не видим ваши платёжные данные.`,
           `<strong>Отзывы и жалобы:</strong> Если вы отправляете отзыв или жалобу, ваше сообщение и указанный адрес почты (по желанию) передаются нашей команде.`,
+          `<strong>Уведомления:</strong> Если вы разрешите уведомления, Google Firebase Cloud Messaging выдаёт приложению случайный токен установки, чтобы мы могли иногда присылать напоминания (например, что бесплатные анализы снова доступны). Токен не связан с вашим именем, почтой или переписками. Уведомления можно отключить в любой момент в настройках телефона.`,
         ],
       },
       {
@@ -185,6 +191,7 @@ const content = {
           'Для открытия и восстановления покупок Pro.',
           'Для понимания паттернов использования, исправления ошибок и сбоев.',
           'Для ответов на отзывы и рассмотрения жалоб.',
+          'Для редких напоминаний, только если вы разрешили уведомления.',
         ],
       },
       {
@@ -224,7 +231,7 @@ const content = {
   es: {
     label: '🇪🇸 Español',
     title: 'Política de Privacidad',
-    updated: 'Última actualización: 22 de diciembre de 2026',
+    updated: 'Última actualización: 27 de diciembre de 2026',
     sections: [
       {
         title: '1. Resumen',
@@ -241,6 +248,7 @@ const content = {
           `<strong>Datos publicitarios:</strong> Nuestro proveedor de anuncios, Google AdMob, puede recopilar identificadores del dispositivo, dirección IP e información del dispositivo para mostrar y medir anuncios. En la UE, el Reino Unido y Suiza pedimos primero tu consentimiento (formulario de consentimiento de Google); puedes cambiar tu elección en Ajustes › Ad privacy choices.`,
           `<strong>Compras:</strong> Los pagos los gestionan App Store o Google Play. RevenueCat procesa tu historial de compras con un ID anónimo para activar y restaurar Pro. Nunca vemos tus datos de pago.`,
           `<strong>Comentarios y reportes:</strong> Si envías un comentario o un reporte de seguridad, tu mensaje y el correo que indiques (opcional) llegan a nuestro equipo.`,
+          `<strong>Notificaciones:</strong> Si permites las notificaciones, Google Firebase Cloud Messaging le da a la app un token de instalación aleatorio para que podamos enviarte recordatorios ocasionales (por ejemplo, que tus análisis gratis vuelven a estar listos). El token no está vinculado a tu nombre, correo ni chats. Puedes desactivar las notificaciones cuando quieras en los ajustes del teléfono.`,
         ],
       },
       {
@@ -251,6 +259,7 @@ const content = {
           'Para activar y restaurar compras de Pro.',
           'Para entender los patrones de uso y corregir errores y fallos.',
           'Para responder a tus comentarios y gestionar reportes de seguridad.',
+          'Para enviarte recordatorios ocasionales, solo si permites las notificaciones.',
         ],
       },
       {

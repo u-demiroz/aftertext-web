@@ -4,6 +4,7 @@
 // Updated 16 Dec 2026 to match what app 1.4.7 / iOS 1.8.2 actually does (docs/PRIVACY_DATA_MAP.md).
 // 22 Dec 2026: Meta App Events removed from current versions (Android 1.4.9, iOS 1.8.4; SDK dropped 19 Dec).
 // 27 Dec 2026: push notifications disclosed (Firebase Cloud Messaging; asked after the first result from Android 1.4.10 / iOS 1.8.5).
+// 29 Dec 2026: Firebase App Check disclosed (Play Integrity / DeviceCheck, monitoring mode from the ~10 Jan 2027 app release).
 
 import Link from 'next/link'
 import Image from 'next/image'
@@ -15,7 +16,7 @@ const content = {
   en: {
     label: '🇬🇧 English',
     title: 'Privacy Policy',
-    updated: 'Last updated: 27 December 2026',
+    updated: 'Last updated: 29 December 2026',
     sections: [
       {
         title: '1. Overview',
@@ -33,6 +34,7 @@ const content = {
           `<strong>Purchases:</strong> Payments are handled by the App Store or Google Play. RevenueCat processes your purchase history under an anonymous ID so Pro can be unlocked and restored. We never see your payment details.`,
           `<strong>Feedback and reports:</strong> If you send feedback or a safety report, your message and the email address you enter (optional) are delivered to our team.`,
           `<strong>Notifications:</strong> If you allow notifications, Google Firebase Cloud Messaging gives the app a random installation token so we can send occasional reminders (for example, that your free analyses are ready again). The token is not linked to your name, email or chats. You can turn notifications off at any time in your phone's settings.`,
+          `<strong>App integrity (newer versions):</strong> To protect our servers from abuse, newer app versions use Google Firebase App Check, which asks Google Play Integrity (Android) or Apple DeviceCheck (iOS) to confirm that requests come from the genuine app. This sends an integrity token and basic device information (such as model and OS version) to Google or Apple. It is not linked to your name, email or chats and is not used for advertising.`,
         ],
       },
       {
@@ -48,7 +50,7 @@ const content = {
       },
       {
         title: '4. Data Sharing',
-        body: `We do not sell your personal data. We share data only with the service providers that run the app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), RevenueCat and Slack (feedback messages only); older app versions also Meta (App Events). We do not use your chats or screenshots to train AI models.`,
+        body: `We do not sell your personal data. We share data only with the service providers that run the app: Google (Firebase, Gemini, ML Kit, AdMob), Apple (DeviceCheck, newer versions), Yandex (AppMetrica), RevenueCat and Slack (feedback messages only); older app versions also Meta (App Events). We do not use your chats or screenshots to train AI models.`,
       },
       {
         title: "5. Children's Privacy",
@@ -83,7 +85,7 @@ const content = {
   tr: {
     label: '🇹🇷 Türkçe',
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: 27 Aralık 2026',
+    updated: 'Son güncelleme: 29 Aralık 2026',
     sections: [
       {
         title: '1. Genel Bakış',
@@ -101,6 +103,7 @@ const content = {
           `<strong>Satın almalar:</strong> Ödemeleri App Store veya Google Play alır. RevenueCat, Pro'nun açılıp geri yüklenebilmesi için satın alma geçmişinizi anonim bir kimlikle işler. Ödeme bilgilerinizi hiçbir zaman görmeyiz.`,
           `<strong>Geri bildirim ve bildirimler:</strong> Geri bildirim veya güvenlik bildirimi gönderirseniz mesajınız ve girdiğiniz e-posta adresi (isteğe bağlı) ekibimize iletilir.`,
           `<strong>Bildirimler:</strong> Bildirimlere izin verirseniz Google Firebase Cloud Messaging uygulamaya rastgele bir kurulum anahtarı verir; böylece ara sıra hatırlatma gönderebiliriz (ör. ücretsiz analizlerinizin yeniden hazır olduğu). Bu anahtar adınıza, e-postanıza veya sohbetlerinize bağlanmaz. Bildirimleri istediğiniz an telefonunuzun ayarlarından kapatabilirsiniz.`,
+          `<strong>Uygulama bütünlüğü (yeni sürümler):</strong> Sunucularımızı kötüye kullanıma karşı korumak için yeni uygulama sürümleri Google Firebase App Check kullanır; isteklerin gerçek uygulamadan geldiğini Google Play Integrity (Android) veya Apple DeviceCheck (iOS) ile doğrular. Bunun için Google'a veya Apple'a bir bütünlük anahtarı ve temel cihaz bilgisi (model, işletim sistemi sürümü gibi) gider. Bu bilgi adınıza, e-postanıza veya sohbetlerinize bağlanmaz ve reklam için kullanılmaz.`,
         ],
       },
       {
@@ -116,7 +119,7 @@ const content = {
       },
       {
         title: '4. Veri Paylaşımı',
-        body: `Kişisel verilerinizi satmıyoruz. Verileri yalnızca uygulamayı çalıştıran hizmet sağlayıcılarla paylaşırız: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), RevenueCat ve Slack (yalnızca geri bildirim mesajları); eski uygulama sürümlerinde ayrıca Meta (App Events). Sohbetlerinizi veya ekran görüntülerinizi yapay zeka modeli eğitmek için kullanmayız.`,
+        body: `Kişisel verilerinizi satmıyoruz. Verileri yalnızca uygulamayı çalıştıran hizmet sağlayıcılarla paylaşırız: Google (Firebase, Gemini, ML Kit, AdMob), Apple (DeviceCheck, yeni sürümler), Yandex (AppMetrica), RevenueCat ve Slack (yalnızca geri bildirim mesajları); eski uygulama sürümlerinde ayrıca Meta (App Events). Sohbetlerinizi veya ekran görüntülerinizi yapay zeka modeli eğitmek için kullanmayız.`,
       },
       {
         title: '5. Çocukların Gizliliği',
@@ -163,7 +166,7 @@ const content = {
   ru: {
     label: '🇷🇺 Русский',
     title: 'Политика конфиденциальности',
-    updated: 'Последнее обновление: 27 декабря 2026',
+    updated: 'Последнее обновление: 29 декабря 2026',
     sections: [
       {
         title: '1. Обзор',
@@ -181,6 +184,7 @@ const content = {
           `<strong>Покупки:</strong> Платежи обрабатывают App Store или Google Play. RevenueCat обрабатывает историю покупок под анонимным идентификатором, чтобы открыть и восстановить Pro. Мы никогда не видим ваши платёжные данные.`,
           `<strong>Отзывы и жалобы:</strong> Если вы отправляете отзыв или жалобу, ваше сообщение и указанный адрес почты (по желанию) передаются нашей команде.`,
           `<strong>Уведомления:</strong> Если вы разрешите уведомления, Google Firebase Cloud Messaging выдаёт приложению случайный токен установки, чтобы мы могли иногда присылать напоминания (например, что бесплатные анализы снова доступны). Токен не связан с вашим именем, почтой или переписками. Уведомления можно отключить в любой момент в настройках телефона.`,
+          `<strong>Целостность приложения (новые версии):</strong> Чтобы защитить наши серверы от злоупотреблений, новые версии приложения используют Google Firebase App Check: он с помощью Google Play Integrity (Android) или Apple DeviceCheck (iOS) подтверждает, что запросы приходят из настоящего приложения. Для этого в Google или Apple передаётся токен целостности и базовые сведения об устройстве (например, модель и версия ОС). Эти данные не связаны с вашим именем, почтой или переписками и не используются для рекламы.`,
         ],
       },
       {
@@ -196,7 +200,7 @@ const content = {
       },
       {
         title: '4. Передача данных',
-        body: `Мы не продаём ваши личные данные. Мы передаём данные только поставщикам услуг, которые обеспечивают работу приложения: Google (Firebase, Gemini, ML Kit, AdMob), Яндекс (AppMetrica), RevenueCat и Slack (только сообщения обратной связи); в старых версиях приложения также Meta (App Events). Мы не используем ваши переписки или скриншоты для обучения моделей ИИ.`,
+        body: `Мы не продаём ваши личные данные. Мы передаём данные только поставщикам услуг, которые обеспечивают работу приложения: Google (Firebase, Gemini, ML Kit, AdMob), Apple (DeviceCheck, новые версии), Яндекс (AppMetrica), RevenueCat и Slack (только сообщения обратной связи); в старых версиях приложения также Meta (App Events). Мы не используем ваши переписки или скриншоты для обучения моделей ИИ.`,
       },
       {
         title: '5. Конфиденциальность детей',
@@ -231,7 +235,7 @@ const content = {
   es: {
     label: '🇪🇸 Español',
     title: 'Política de Privacidad',
-    updated: 'Última actualización: 27 de diciembre de 2026',
+    updated: 'Última actualización: 29 de diciembre de 2026',
     sections: [
       {
         title: '1. Resumen',
@@ -249,6 +253,7 @@ const content = {
           `<strong>Compras:</strong> Los pagos los gestionan App Store o Google Play. RevenueCat procesa tu historial de compras con un ID anónimo para activar y restaurar Pro. Nunca vemos tus datos de pago.`,
           `<strong>Comentarios y reportes:</strong> Si envías un comentario o un reporte de seguridad, tu mensaje y el correo que indiques (opcional) llegan a nuestro equipo.`,
           `<strong>Notificaciones:</strong> Si permites las notificaciones, Google Firebase Cloud Messaging le da a la app un token de instalación aleatorio para que podamos enviarte recordatorios ocasionales (por ejemplo, que tus análisis gratis vuelven a estar listos). El token no está vinculado a tu nombre, correo ni chats. Puedes desactivar las notificaciones cuando quieras en los ajustes del teléfono.`,
+          `<strong>Integridad de la app (versiones nuevas):</strong> Para proteger nuestros servidores frente a abusos, las versiones nuevas de la app usan Google Firebase App Check, que pide a Google Play Integrity (Android) o Apple DeviceCheck (iOS) que confirme que las solicitudes vienen de la app original. Para ello se envía a Google o Apple un token de integridad e información básica del dispositivo (como modelo y versión del sistema). No está vinculado a tu nombre, correo ni chats y no se usa para publicidad.`,
         ],
       },
       {
@@ -264,7 +269,7 @@ const content = {
       },
       {
         title: '4. Compartición de Datos',
-        body: `No vendemos tus datos personales. Solo compartimos datos con los proveedores que hacen funcionar la app: Google (Firebase, Gemini, ML Kit, AdMob), Yandex (AppMetrica), RevenueCat y Slack (solo mensajes de comentarios); en versiones anteriores de la app, también Meta (App Events). No usamos tus chats ni tus capturas para entrenar modelos de IA.`,
+        body: `No vendemos tus datos personales. Solo compartimos datos con los proveedores que hacen funcionar la app: Google (Firebase, Gemini, ML Kit, AdMob), Apple (DeviceCheck, versiones nuevas), Yandex (AppMetrica), RevenueCat y Slack (solo mensajes de comentarios); en versiones anteriores de la app, también Meta (App Events). No usamos tus chats ni tus capturas para entrenar modelos de IA.`,
       },
       {
         title: '5. Privacidad de Menores',
